@@ -26,4 +26,5 @@ jobs:
       - name: Run deep security check
         run: |
           echo "Running deep security audit"
-          python -c "import cryptography; print(' cryptography module loaded successfully'"
+          
+python -c "import cryptography; print('cryptography module loaded successfully
